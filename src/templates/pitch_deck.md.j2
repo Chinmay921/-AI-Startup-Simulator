@@ -1,0 +1,92 @@
+# Pitch Deck: {{ startup_name }}
+
+## Problem
+
+{{ proposal.problem }}
+
+## Solution
+
+{{ proposal.solution }}
+
+## Product
+
+**Core Value Proposition:** {{ proposal.value_proposition }}
+
+**Target Customer:** {{ proposal.target_customer }}
+
+**Technical Approach:**
+- **Architecture:** {{ technical_design.architecture_overview }}
+- **Tech Stack:** 
+  - Frontend: {{ technical_design.tech_stack.frontend }}
+  - Backend: {{ technical_design.tech_stack.backend }}
+  - Database: {{ technical_design.tech_stack.database }}
+  - AI/ML: {{ technical_design.tech_stack.ai_ml }}
+  - Infrastructure: {{ technical_design.tech_stack.infrastructure }}
+
+**AI Integration:** {{ technical_design.ai_integration }}
+
+## Market Opportunity
+
+**Target Users:** {{ market_analysis.target_users }}
+
+**Ideal Customer Profile (ICP):** {{ market_analysis.icp }}
+
+**Market Size:**
+- **TAM (Total Addressable Market):** {{ market_analysis.market_size.tam }}
+- **SAM (Serviceable Addressable Market):** {{ market_analysis.market_size.sam }}
+- **SOM (Serviceable Obtainable Market):** {{ market_analysis.market_size.som }}
+
+## Business Model
+
+*[To be defined based on specific startup]*
+
+## Traction
+
+*[Hypothetical or early indicators]*
+
+## Competitive Advantage
+
+**Differentiation:** {{ market_analysis.differentiation }}
+
+**Moat Assessment:** {{ investor_feedback.moat }}
+
+**Technical Risks:**
+{% for risk in technical_design.technical_risks %}
+- {{ risk }}
+{% endfor %}
+
+## Vision
+
+{{ refined_strategy.vision }}
+
+## Investor Feedback
+
+**Overall Assessment:** {{ investor_feedback.investment_decision }}
+
+**Key Concerns:**
+{% for risk in investor_feedback.risks %}
+- {{ risk }}
+{% endfor %}
+
+**Tough Questions:**
+{% for question in investor_feedback.tough_questions %}
+- {{ question }}
+{% endfor %}
+
+**Suggestions:**
+{% for suggestion in investor_feedback.suggestions %}
+- {{ suggestion }}
+{% endfor %}
+
+## Refined Strategy
+
+**Key Changes:** {{ refined_strategy.key_changes }}
+
+**Refined Problem:** {{ refined_strategy.refined_problem }}
+
+**Refined Solution:** {{ refined_strategy.refined_solution }}
+
+**Refined Target Customer:** {{ refined_strategy.refined_target_customer }}
+
+**Refined Value Proposition:** {{ refined_strategy.refined_value_proposition }}
+

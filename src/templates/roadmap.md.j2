@@ -1,0 +1,46 @@
+# Product Roadmap: {{ startup_name }}
+
+## MVP (Minimum Viable Product)
+
+**Timeline:** {{ roadmap.mvp.timeline }}
+
+**Features:**
+{% for feature in roadmap.mvp.features %}
+- {{ feature }}
+{% endfor %}
+
+**Success Metrics:** {{ roadmap.mvp.success_metrics }}
+
+**Complexity:** {{ technical_design.mvp_complexity }}
+
+## Short-term (3-6 months)
+
+**Timeline:** {{ roadmap.short_term.timeline }}
+
+**Goals:** {{ roadmap.short_term.goals }}
+
+**Features:**
+{% for feature in roadmap.short_term.features %}
+- {{ feature }}
+{% endfor %}
+
+## Long-term (12+ months)
+
+**Timeline:** {{ roadmap.long_term.timeline }}
+
+**Vision:** {{ roadmap.long_term.vision }}
+
+**Features:**
+{% for feature in roadmap.long_term.features %}
+- {{ feature }}
+{% endfor %}
+
+## Technical Considerations
+
+**Scalability:** {{ technical_design.scalability_considerations }}
+
+**Technical Risks:**
+{% for risk in technical_design.technical_risks %}
+- {{ risk }}
+{% endfor %}
+

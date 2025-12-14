@@ -1,0 +1,71 @@
+# Market Analysis: {{ startup_name }}
+
+## Target Users
+
+{{ market_analysis.target_users }}
+
+## Ideal Customer Profile (ICP)
+
+{{ market_analysis.icp }}
+
+## Market Size
+
+- **TAM (Total Addressable Market):** {{ market_analysis.market_size.tam }}
+- **SAM (Serviceable Addressable Market):** {{ market_analysis.market_size.sam }}
+- **SOM (Serviceable Obtainable Market):** {{ market_analysis.market_size.som }}
+
+## Competitors
+
+{% for competitor in market_analysis.competitors %}
+### {{ competitor.name }}
+
+**Approach:** {{ competitor.approach }}
+
+**Strengths:**
+- {{ competitor.strengths }}
+
+**Weaknesses:**
+- {{ competitor.weaknesses }}
+
+{% endfor %}
+
+## Differentiation
+
+{{ market_analysis.differentiation }}
+
+## Go-to-Market (GTM) Strategy
+
+{{ market_analysis.gtm_strategy }}
+
+## Positioning
+
+{{ market_analysis.positioning }}
+
+## Messaging
+
+**Primary Message:** {{ market_analysis.messaging.primary }}
+
+**For Users:** {{ market_analysis.messaging.for_users }}
+
+**For Investors:** {{ market_analysis.messaging.for_investors }}
+
+## Why This Startup Stands Out
+
+### Clear Moat
+
+{{ investor_feedback.moat }}
+
+### AI Leverage
+
+{{ technical_design.ai_integration }}
+
+### Unique Insight
+
+{{ refined_strategy.refined_value_proposition }}
+
+## Market Assessment
+
+**Investor's View:** {{ investor_feedback.market_assessment }}
+
+**Problem-Solution Fit:** {{ investor_feedback.problem_solution_fit }}
+
